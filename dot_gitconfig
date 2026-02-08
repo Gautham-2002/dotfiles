@@ -1,0 +1,5 @@
+[user]
+	email = gautham.g@thekaios.com
+	name = gautham
+[credential]
+	helper = store --file ~/.git-credentials

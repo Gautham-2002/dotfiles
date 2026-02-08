@@ -1,0 +1,12 @@
+# Ignore everything by default
+*
+
+# But track these
+!.gitignore
+!chezmoi.toml
+!chezmoi.yaml
+!chezmoi.json
+!dot_*
+!private_*
+!encrypted_*
+!run_*
